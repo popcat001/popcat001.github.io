@@ -12,6 +12,7 @@ Personal site hosting in-depth AI engineering tutorials.
 - [How the Claude Code Team Does Code Review](code-review-at-anthropic-tutorial.html)
 - [Claude Ship: Anthropic Wants Claude to Get Your PRs Merged, Too](introducing-claude-ship-en.html)
 - [Anthropic 推出 Claude Ship 测试版](introducing-claude-ship.html) (中文)
+- [Beyond Code Generation: Architecture and Verification in the Age of Agentic AI](beyond-code-generation-agentic-ai.html)
 
 ## Adding a new article
 
