@@ -97,6 +97,37 @@ a { color: var(--link); }
 .prompt-label { margin: 0; font-weight: 600; color: var(--link); }
 .prompt p { color: var(--ink); }
 .prompt p:last-child { margin-bottom: 0; }
+
+.table-wrap {
+  margin: 1.2rem 0 1.5rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+table.ladder {
+  width: 100%;
+  min-width: 38rem;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  background: #fffcf8;
+}
+.ladder th,
+.ladder td {
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  padding: 0.65rem 0.75rem;
+}
+.ladder th {
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--accent-soft);
+}
+.ladder td:first-child {
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+}
 footer.note {
   margin-top: 2.2rem;
   padding-top: 1.2rem;
@@ -146,12 +177,52 @@ footer.note {
 
 <h2 id="ladder">Climb the 2x–100x ladder</h2>
 <p>When Osmani is asked how to be more ambitious, he asks the person to choose a multiplier: if this were 2x, 5x, 10x, or 100x cheaper to make, what would I do? Multipliers break at different points. You can’t get to 5x by doubling down on the 2x approach; what has to change shows where the bottleneck actually is.</p>
+<div class="table-wrap">
+  <table class="ladder">
+    <thead>
+      <tr>
+        <th>Multiplier</th>
+        <th>What you’re really doing</th>
+        <th>What has to change</th>
+        <th>Where the bottleneck moves</th>
+        <th>The question to ask</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>2x</td>
+        <td>The same thing, faster. The agent does the work you would have done.</td>
+        <td>Your tools</td>
+        <td>From typing to reviewing</td>
+        <td>“What can I delegate?”</td>
+      </tr>
+      <tr>
+        <td>5x</td>
+        <td>Things differently. Several streams in parallel, no waiting on handoffs.</td>
+        <td>Your process</td>
+        <td>From reviewing to coordinating</td>
+        <td>“What am I waiting on?”</td>
+      </tr>
+      <tr>
+        <td>10x</td>
+        <td>Different things. The next ten features instead of the next three; a quarter’s roadmap in weeks.</td>
+        <td>Your verification</td>
+        <td>From coordinating to checking</td>
+        <td>“What would we build if building cost a tenth?”</td>
+      </tr>
+      <tr>
+        <td>100x</td>
+        <td>Different questions. Twenty experiments instead of one argument; the product you weren’t sure about; the next product.</td>
+        <td>Your decisions</td>
+        <td>From checking to judgment and taste</td>
+        <td>“What would we try if trying were nearly free?”</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<p>2x and 5x are a faster pair of hands. At 10x, the plan changes. At 100x, the company changes. It’s a product problem, not an engineering problem.</p>
 <ul>
   <li><strong>Name the rung you’re actually on.</strong> Most people he talks to are at 2x but think they’re at 10x. 2x is real and where everyone starts — but if you think you’re already at 10x, you won’t build the verification 10x requires, then conclude that AI just produces slop.</li>
-  <li><strong>At 2x, change your tools.</strong> Do the same thing faster; the agent does the work you would have done. The bottleneck moves from typing to reviewing. Ask: “What can I delegate?”</li>
-  <li><strong>At 5x, change your process.</strong> Do things differently: several streams in parallel, no waiting on handoffs. The bottleneck moves from reviewing to coordinating. Ask: “What am I waiting on?”</li>
-  <li><strong>At 10x, change your verification.</strong> Do different things — the next ten features instead of the next three; a quarter’s roadmap in weeks. The bottleneck moves from coordinating to checking. Ask: “What would we build if building cost a tenth?” Here the plan changes. It’s a product problem, not an engineering problem.</li>
-  <li><strong>At 100x, change your decisions.</strong> Ask different questions: twenty experiments instead of one argument; the product you weren’t sure about; the next product. The bottleneck moves from checking to judgment and taste. Ask: “What would we try if trying were nearly free?” At this rung, the company changes.</li>
   <li><strong>Start with the hardest version you can check.</strong> You can skip rungs, but you can’t skip the checks. A team that jumps to twenty experiments without a way to coordinate them, or tries 10x without automated validation, will get eaten alive by review and coordination problems.</li>
   <li><strong>Only add zeros as fast as your checks can keep up.</strong> Track revert rate first — it’s your slop meter. If you add a zero and reverts climb, go back a level and build the checks you skipped.</li>
 </ul>
