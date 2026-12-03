@@ -13,6 +13,7 @@ Personal site hosting in-depth AI engineering tutorials.
 - [Claude Ship: Anthropic Wants Claude to Get Your PRs Merged, Too](introducing-claude-ship-en.html)
 - [Anthropic 推出 Claude Ship 测试版](introducing-claude-ship.html) (中文)
 - [Beyond Code Generation: Architecture and Verification in the Age of Agentic AI](beyond-code-generation-agentic-ai.html)
+- [How to Be More Ambitious: Key Takeaways](how-to-be-more-ambitious-takeaways.html) (summary of Felix Rieseberg)
 
 ## Adding a new article
 
