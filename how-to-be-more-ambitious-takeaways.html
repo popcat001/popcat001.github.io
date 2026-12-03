@@ -6,7 +6,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How to Be More Ambitious: Key Takeaways</title>
-<meta name="description" content="A summary of Felix Rieseberg’s tutorial on four types of ambition when using AI — Speed, Altitude, Depth, and Range — and why self-efficacy is the real constraint.">
+<meta name="description" content="A summary of Felix Rieseberg’s tutorial, organized as action items for three kinds of ambition with AI: Altitude, Depth, and Range.">
 <style>
 :root {
   --bg: #f6f3ee;
@@ -65,32 +65,35 @@ h1 {
   color: var(--muted);
 }
 .notice p { margin: 0; }
+.intro { margin: 1.6rem 0 0.4rem; }
 h2 {
   font-size: 1.3rem;
   line-height: 1.35;
-  margin: 2.6rem 0 0.9rem;
-  letter-spacing: -0.01em;
-}
-h3 {
-  font-size: 1.08rem;
-  line-height: 1.35;
-  margin: 1.8rem 0 0.6rem;
+  margin: 2.4rem 0 0.9rem;
   letter-spacing: -0.01em;
 }
 p { margin: 0.9rem 0; }
 ul { margin: 0.6rem 0 1rem; padding-left: 1.3rem; }
-li { margin: 0.4rem 0; }
+li { margin: 0.45rem 0; }
 strong { font-weight: 650; }
 em { font-style: italic; }
 a { color: var(--link); }
 blockquote {
-  margin: 1.2rem 0;
+  margin: 0.8rem 0 1.1rem;
   padding: 0.7rem 1rem 0.7rem 1.1rem;
   border-left: 3px solid var(--accent);
   background: var(--accent-soft);
   border-radius: 0 10px 10px 0;
 }
 blockquote p { margin: 0.3rem 0; }
+.closing-note {
+  margin-top: 2.4rem;
+  padding: 1.1rem 1.2rem 0.4rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.closing-note p:first-child { margin-top: 0; }
 footer.note {
   margin-top: 2.2rem;
   padding-top: 1.2rem;
@@ -110,53 +113,64 @@ footer.note {
   <p class="back"><a href="index.html">← All tutorials</a></p>
   <div class="kicker">Summary · Felix Rieseberg</div>
   <h1>How to Be More Ambitious: Key Takeaways</h1>
-  <p class="dek">A summary of Felix Rieseberg’s tutorial on using AI models with more ambition — not original writing.</p>
+  <p class="dek">A summary of Felix Rieseberg’s tutorial, organized as action items for Altitude, Depth, and Range — not original writing.</p>
   <p class="meta">
     Summary of <a href="https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/">How to be more ambitious: A tutorial for humans with models</a> by <a href="https://felixrieseberg.com/">Felix Rieseberg</a><br>
-    Original published: October 13, 2026 · Estimated read time: ~6 min
+    Original published: October 13, 2026 · Estimated read time: ~5 min
   </p>
   <div class="notice">
     <p>This page is a key-takeaways summary of Felix Rieseberg’s post. It is not original writing by popcat001. Read the <a href="https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/">original article</a>.</p>
   </div>
 </header>
 
-<h2>Overview</h2>
-<p>Felix Rieseberg, an engineering manager at Anthropic who has led work on Claude.ai, Cowork, and Claude Code Desktop, writes that people ought to be more ambitious when using AI — and that this has become a rallying cry that is hard to follow. He offers a tutorial built around four types of ambition: Speed, Altitude, Depth, and Range. He skips Speed as already well established, then argues the advice is needed because humans are limited by self-efficacy, which matters even more when model capabilities leap every couple of weeks.</p>
+<div class="intro">
+  <p>Felix Rieseberg, an engineering manager at Anthropic, writes that people ought to be more ambitious when using AI — and that this has become a rallying cry that is hard to follow. He thinks of ambition in four types: Speed, Altitude, Depth, and Range. Speed is doing the same work in less time — “the bread and butter for AI’s economic value” — but it is well established and requires little creativity, so he skips it. The action items below are for the other three. He primarily uses Claude, but says the advice is not model-specific.</p>
+</div>
 
-<h2>Key takeaways</h2>
+<h2>Altitude</h2>
+<p>Altitude means going up in abstraction and considering the outcome rather than the individual task. Instead of handing the model your best guess at the next step, ask what you want to happen next — the goal beyond the goal. There are still limits: in 2026, “Claude, go make money” does not seem to work for most businesses by itself.</p>
+<ul>
+  <li>Ask for the goal beyond the goal, not the next task. (He went from asking Claude to fix individual crashes to asking it to keep the apps crash-free.)</li>
+  <li>Give the model as much data as you can get, not just the numbers in the template. Ask what changed, why, and what should be done about it.</li>
+  <li>Ask the model to work out the most urgent decisions and start potential directions with for/against arguments.</li>
+  <li>If the current process exists so leadership can catch problems early and move money and people, ask the model to design a better way, show from your own history that it would have caught things sooner, and run it beside the current one.</li>
+  <li>Change the workflow so the model can work at that altitude: give it a way to fetch the relevant reports, map versions to commits, and independently reproduce and verify fixes.</li>
+  <li>Use altitude when you are after an ultimate outcome — a good tell is that you will have meetings to discuss the work. It works less well for creative endeavors.</li>
+</ul>
 
-<h3>1. Ambition comes in four types; Speed is not the interesting one</h3>
-<p>Rieseberg thinks of ambition as Speed, Altitude, Depth, and Range. Speed is doing the same work in less time — “the bread and butter for AI’s economic value” — but it is well established and requires little creativity in how you approach AI, so he skips it. The rest of the essay is about going up in abstraction (Altitude), approaching a task the way a field-leading expert would (Depth), and drawing on multiple fields rather than only the one the task seems to need on the surface (Range). He primarily uses Claude, but says the advice is not model-specific.</p>
-
-<h3>2. Altitude means asking for the outcome beyond the task</h3>
-<p>People often give the model their best guess at the next task. To be more ambitious in altitude, ask what you want to happen next — “the goal beyond the goal.” His example: he used to ask Claude to fix individual crashes; eventually he asked it to keep the apps crash-free. Altitude is also where people find durable workflows that take the human out of the loop, so you are not constantly feeding the model task after task.</p>
-
-<h3>3. Raise altitude in steps, and be ready to change the workflow</h3>
-<p>Using a quarterly business review as a mundane example, he climbs from filling in a deck to more ambitious asks: give the model as much data as you can and ask what changed this quarter, why, and what should be done; then have it work out the three most urgent decisions, with for-and-against arguments for potential directions; then ask it to design a better way than a quarterly deck for leadership to catch problems early and move money and people, show from the company’s own history that it would have caught things sooner, and run that approach beside the current one for a quarter. Altitude works best when you really are after an ultimate outcome, and less well for creative work. A tell that it fits is if you will have meetings to discuss whatever you are working on. There are limits — “Claude, go make money” does not seem to work for most businesses by itself in 2026. Doing this well often means changing the workflow so the model can fetch the right data, map app versions to git commits, and independently reproduce and verify fixes.</p>
-
-<h3>4. Depth means using expert methods, not just expert vocabulary</h3>
-<p>Being ambitious in depth means pushing the model to use the tools, techniques, media, and knowledge employed by the best professionals in the field — and keeping at it until even those people might learn something new from the work. When prompted to act like a professional, models often switch vocabulary without actually switching methods. If Claude reaches for markdown tables, insist on databases and statistical models. You do not necessarily have to know what the experts use; Claude usually does.</p>
-
-<h3>5. Push depth with hard goals, raw data, new knowledge, and an outside judge</h3>
-<p>Rieseberg describes a mix of techniques. Pick unreasonable goals and tell the model they are very reasonable: if you need a site to load in 5 seconds instead of 10, ask for 200 milliseconds; if something seems impossible to the model, reiterate that it is solvable and it just needs to keep going. Challenge what you know by giving the model raw information and asking it to check assumptions adversarially — for example, “We believe churn is an onboarding problem. Try to reproduce that from the raw data.” Once it is deep in the data, ask it to produce new knowledge: build a simulation, find a blind spot (such as the earliest signal of churn you do not know about yet), and show that it predicts on data it has not seen. And do not ask the model to judge itself. In October 2026, he implores readers to insist on outside validation, ideally a tool the model can run to get feedback immediately.</p>
-
-<h3>6. Ask for a deeper version of the task, not a bigger one</h3>
-<p>A prompt he often uses:</p>
+<h2>Depth</h2>
+<p>Depth means considering a task the way a field-leading expert would: going one level deeper to the underlying data, tools, and problems. Push the model to use the tools, techniques, media, and knowledge of the best professionals, and keep pushing until even those people might learn something new from the work.</p>
+<ul>
+  <li>Insist on the same instruments the best in the industry use, not just professional vocabulary. When the model reaches for markdown tables, insist on databases and statistical models. You do not have to know what the experts use; the model usually does.</li>
+  <li>Pick unreasonable goals and tell the model they are very reasonable. If you need a page to load in 5 seconds instead of 10, ask for 200 milliseconds. If something seems impossible, reiterate that it is solvable and the model needs to keep going.</li>
+  <li>Give the model access to the raw information and ask it to adversarially check your assumptions. (“We believe churn is an onboarding problem. Try to reproduce that from the raw data.”)</li>
+  <li>Once the model is deep in the data, ask it to produce new knowledge and find blind spots — for example, build a simulation from your logs, find the earliest signal you do not yet know about, and show that it predicts on data it has not seen.</li>
+  <li>Use an outside judge. Do not ask the model to judge itself. Ideally, give it a tool it can run to get feedback immediately.</li>
+  <li>Ask for a deeper version of the task, not a bigger one. Before rewriting, have the model do the following, then rewrite your prompt to ask for exactly that:</li>
+</ul>
 <blockquote>
-  <p>I want a deeper version of this task, not a bigger one. Before rewriting it: (1) say what a top professional in this field would do here that I’m not asking for; (2) name the rawest material they would start from instead of what has already been digested for me; (3) name the specific methods and tools they would use; (4) say what, other than you or me, would show the result is right. Then rewrite my prompt to ask for exactly that.</p>
+  <p>(1) Say what a top professional in this field would do here that you are not asking for; (2) name the rawest material they would start from instead of what has already been digested for you; (3) name the specific methods and tools they would use; (4) say what, other than you or the model, would show the result is right.</p>
 </blockquote>
 
-<h3>7. Range means bringing in more fields than used to be economical</h3>
-<p>Being ambitious in range means considering the work from the perspective of more fields than would have been economical in the past — the way a heist movie spends its first act assembling a diverse crew. As AI products make multi-agent systems easier (multiple threads, orchestrators, or subagents), he has seen interesting results from asking Claude to bring in additional fields. This, he says, is easily where he sees the most magic. Putting it into practice takes creativity: only after seeing his colleague Alex Albert use Blender to render interior designs did he consider using Claude for 3D environments on his homepage, even though he had previously made video games.</p>
+<h2>Range</h2>
+<p>Range means considering the work from more fields than would have been economical in the past. As AI products make multi-agent systems easier, this is where Rieseberg sees the most magic — but putting it into practice takes creativity.</p>
+<ul>
+  <li>Ask the model to bring in additional fields. Use multiple threads, orchestrators, or subagents when that helps assemble those perspectives.</li>
+  <li>Replace nouns with verbs. A quarterly review is not “a deck”; it is “getting busy people to believe a story about cause and effect, and to decide under uncertainty, in 30 minutes.” The verbs make it easier to see which fields might help.</li>
+  <li>Assemble the crew to find fields and techniques, not to role-play. Don’t ask the model to write like a short seller; ask it to do what a short seller does to research their position.</li>
+  <li>Look past the obvious tools for the task. He only thought to use Claude for 3D homepage environments after seeing a colleague use Blender — even though he had previously made video games.</li>
+</ul>
 
-<h3>8. Replace nouns with verbs, and assemble a crew for techniques — not role-play</h3>
-<p>He uses an old trick from <em>The Art of Innovation</em> by Tom Kelley and Jonathan Littman: replace nouns with verbs. A quarterly review is not “a deck.” It is “getting busy people to believe a story about cause and effect, and to decide under uncertainty, in 30 minutes.” The verbs make it easier to see which fields might help. Then “assemble the crew” in order to find fields and techniques. It is easy to slip into role-play, which makes the transcript weirder without improving the outcome. Don’t ask the model to write like a short seller; ask it to do what a short seller does to research their position.</p>
-
-<h3>9. The model needs a computer and access to relevant data</h3>
-<p>All of the forms of ambition he describes require the model to have a computer that can install software and access relevant data, whether through MCP connectors or other means. Plenty of tools make this possible, and he recommends using one.</p>
-
-<h3>10. The real constraint is self-efficacy, and it can be hacked</h3>
-<p>Rieseberg argues this tutorial is necessary because humans have always been held back by what they believe possible, and usually trust themselves only in narrow disciplines. Michelangelo famously did not want to paint the Sistine Chapel — he was a sculptor, not a painter. Psychology calls this self-efficacy: people who believe in their abilities more actually accomplish more, and there is evidence it can be hacked. Locke and Latham, reviewing 35 years of goal-setting research, found that people given specific hard goals perform better than those told to try their best. Stripe founder Patrick Collison maintains a “Fast” list of things humans have accomplished when given audacious goals and tight deadlines. Documented hacks include believing hard things are possible (George Dantzig solved two unsolved statistics problems after copying them off the blackboard, thinking they were homework); watching someone else do them (Roger Bannister’s four-minute mile was matched 46 days later; in the same London race where Sabastian Sawe ran the first official sub-two-hour marathon, the runner-up also broke two hours); and giving yourself permission to fail (the core thesis of <em>The Inner Game of Tennis</em>; Linux, announced as “just a hobby, won’t be big and professional like gnu”). Self-efficacy is not a new problem, but it is a more powerful one now, because our abilities make leaps every couple of weeks.</p>
+<div class="closing-note">
+  <p>Across all three, give the model a computer that can install software and access to relevant data, whether through MCP connectors or other means. Use a tool that makes that possible.</p>
+  <p>The reason this is necessary, Rieseberg argues, is self-efficacy: humans are held back by what they believe possible, and usually trust themselves only in narrow disciplines. That constraint can be hacked:</p>
+  <ul>
+    <li>Set specific hard goals rather than telling yourself to try your best. (Locke and Latham found this beats “do your best”; Patrick Collison’s “Fast” list collects audacious goals with tight deadlines.)</li>
+    <li>Treat hard things as possible. (George Dantzig solved two unsolved statistics problems after copying them off the blackboard, thinking they were homework.)</li>
+    <li>Watch someone else do the hard thing. (Roger Bannister’s four-minute mile was matched 46 days later; in the same London race where Sabastian Sawe ran the first official sub-two-hour marathon, the runner-up also broke two hours.)</li>
+    <li>Give yourself permission to fail. (The core thesis of <em>The Inner Game of Tennis</em>; Linux was announced as “just a hobby, won’t be big and professional like gnu.”)</li>
+  </ul>
+</div>
 
 <footer class="note">
   <p>This page is a key-takeaways summary of Felix Rieseberg’s article, not original writing by popcat001. Read the original: <a href="https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/">How to be more ambitious: A tutorial for humans with models</a> (felixrieseberg.com, October 13, 2026).</p>
