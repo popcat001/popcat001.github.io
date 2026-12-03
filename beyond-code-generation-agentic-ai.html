@@ -7,11 +7,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Beyond Code Generation: Architecture and Verification in the Age of Agentic AI</title>
 <meta name="description" content="As code generation becomes cheaper, architecture, specification, and verification become more valuable. A framework of three pillars for sustainable agentic software engineering.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..650;1,7..72,400&display=swap">
 <style>
 :root {
+  --text: #37332e;
   --bg: #f6f3ee;
   --paper: #fffcf8;
-  --ink: #1c1917;
+  --ink: #0f0d0c;
   --muted: #5c574f;
   --line: #e6e0d6;
   --accent: #c45c3e;
@@ -23,12 +27,14 @@ html { font-size: 18px; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   background: var(--bg);
-  color: var(--ink);
-  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  color: var(--text);
+  font-family: "Literata", Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   line-height: 1.7;
   text-rendering: optimizeLegibility;
 }
-.wrap { max-width: 720px; margin: 0 auto; padding: 2.2rem 1.25rem 4rem; }
+.wrap { max-width: 800px; margin: 0 auto; padding: 2.2rem 1.25rem 4rem; }
 .back { margin: 0 0 1.2rem; font-size: 0.9rem; }
 .back a { color: var(--muted); text-decoration: none; }
 .back a:hover { color: var(--link); }
@@ -41,10 +47,11 @@ header.hero { margin-bottom: 2rem; }
   font-weight: 600;
   margin-bottom: 0.7rem;
 }
+h1, h2, h3 { color: var(--ink); text-wrap: balance; }
 h1 {
-  font-size: clamp(1.7rem, 4.5vw, 2.2rem);
-  line-height: 1.25;
-  font-weight: 700;
+  font-size: clamp(1.9rem, 6vw, 2.6rem);
+  line-height: 1.2;
+  font-weight: 600;
   letter-spacing: -0.02em;
   margin: 0 0 0.85rem;
 }
@@ -56,9 +63,12 @@ h1 {
   line-height: 1.6;
 }
 h2 {
-  font-size: 1.3rem;
-  line-height: 1.35;
-  margin: 2.6rem 0 0.9rem;
+  font-size: 1.65rem;
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 3.4rem 0 0.8rem;
+  padding-top: 1.8rem;
+  border-top: 1px solid var(--line);
   letter-spacing: -0.01em;
 }
 h3 {
@@ -70,7 +80,7 @@ h3 {
 p { margin: 0.9rem 0; }
 ul { margin: 0.6rem 0 1rem; padding-left: 1.3rem; }
 li { margin: 0.4rem 0; }
-strong { font-weight: 650; }
+strong { font-weight: 600; color: var(--ink); }
 em { font-style: italic; }
 a { color: var(--link); }
 figure {

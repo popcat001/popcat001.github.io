@@ -7,11 +7,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How to Be More Ambitious: Key Takeaways</title>
 <meta name="description" content="A summary of Felix Rieseberg’s tutorial, organized as action items for three kinds of ambition with AI: Altitude, Depth, and Range.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..650;1,7..72,400&display=swap">
 <style>
 :root {
   --bg: #f6f3ee;
-  --paper: #fffcf8;
-  --ink: #1c1917;
+  --ink: #0f0d0c;
+  --text: #37332e;
   --muted: #5c574f;
   --line: #e6e0d6;
   --accent: #c45c3e;
@@ -23,12 +26,14 @@ html { font-size: 18px; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   background: var(--bg);
-  color: var(--ink);
-  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: "Literata", Georgia, serif;
   line-height: 1.7;
   text-rendering: optimizeLegibility;
 }
-.wrap { max-width: 720px; margin: 0 auto; padding: 2.2rem 1.25rem 4rem; }
+.wrap { max-width: 800px; margin: 0 auto; padding: 2.2rem 1.25rem 4rem; }
 .back { margin: 0 0 1.2rem; font-size: 0.9rem; }
 .back a { color: var(--muted); text-decoration: none; }
 .back a:hover { color: var(--link); }
@@ -41,10 +46,11 @@ header.hero { margin-bottom: 2rem; }
   font-weight: 600;
   margin-bottom: 0.7rem;
 }
+h1, h2 { color: var(--ink); text-wrap: balance; }
 h1 {
-  font-size: clamp(1.7rem, 4.5vw, 2.2rem);
-  line-height: 1.25;
-  font-weight: 700;
+  font-size: clamp(1.9rem, 6vw, 2.6rem);
+  line-height: 1.15;
+  font-weight: 600;
   letter-spacing: -0.02em;
   margin: 0 0 0.85rem;
 }
@@ -55,45 +61,35 @@ h1 {
   margin: 0.9rem 0 0;
   line-height: 1.6;
 }
-.notice {
-  background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  padding: 0.9rem 1.15rem;
-  margin: 1.4rem 0 0;
-  font-size: 0.92rem;
-  color: var(--muted);
-}
-.notice p { margin: 0; }
+.recap { list-style: none; margin: 1.6rem 0 0; padding: 0; border-top: 1px solid var(--line); }
+.recap li { margin: 0; padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
+.recap a { font-weight: 650; }
 .intro { margin: 1.6rem 0 0.4rem; }
 h2 {
-  font-size: 1.3rem;
-  line-height: 1.35;
-  margin: 2.4rem 0 0.9rem;
+  font-size: 1.65rem;
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 3.4rem 0 0.8rem;
+  padding-top: 1.8rem;
+  border-top: 1px solid var(--line);
   letter-spacing: -0.01em;
 }
+h2 + p { font-size: 1.08rem; }
 p { margin: 0.9rem 0; }
 ul { margin: 0.6rem 0 1rem; padding-left: 1.3rem; }
 li { margin: 0.45rem 0; }
-strong { font-weight: 650; }
+strong { font-weight: 600; color: var(--ink); }
+.example { display: block; margin-top: 0.15rem; font-size: 0.88rem; line-height: 1.6; }
 em { font-style: italic; }
 a { color: var(--link); }
-blockquote {
-  margin: 0.8rem 0 1.1rem;
-  padding: 0.7rem 1rem 0.7rem 1.1rem;
-  border-left: 3px solid var(--accent);
+.prompt {
+  margin: 1rem 0 1.1rem;
+  padding: 1rem 1.2rem;
   background: var(--accent-soft);
-  border-radius: 0 10px 10px 0;
+  border-radius: 8px;
 }
-blockquote p { margin: 0.3rem 0; }
-.closing-note {
-  margin-top: 2.4rem;
-  padding: 1.1rem 1.2rem 0.4rem;
-  background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: 12px;
-}
-.closing-note p:first-child { margin-top: 0; }
+.prompt-label { margin: 0; font-weight: 600; color: var(--link); }
+.prompt ol { margin: 0.5rem 0 0; padding-left: 1.3rem; color: var(--ink); }
 footer.note {
   margin-top: 2.2rem;
   padding-top: 1.2rem;
@@ -113,64 +109,71 @@ footer.note {
   <p class="back"><a href="index.html">← All tutorials</a></p>
   <div class="kicker">Summary · Felix Rieseberg</div>
   <h1>How to Be More Ambitious: Key Takeaways</h1>
-  <p class="dek">A summary of Felix Rieseberg’s tutorial, organized as action items for Altitude, Depth, and Range — not original writing.</p>
+  <p class="dek">Felix Rieseberg’s tutorial, organized as action items for Altitude, Depth, and Range.</p>
   <p class="meta">
     Summary of <a href="https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/">How to be more ambitious: A tutorial for humans with models</a> by <a href="https://felixrieseberg.com/">Felix Rieseberg</a><br>
     Original published: October 13, 2026 · Estimated read time: ~5 min
   </p>
-  <div class="notice">
-    <p>This page is a key-takeaways summary of Felix Rieseberg’s post. It is not original writing by popcat001. Read the <a href="https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/">original article</a>.</p>
-  </div>
+  <ul class="recap" aria-label="Key takeaways">
+    <li><a href="#altitude">Altitude</a>: ask for the outcome, not the next task.</li>
+    <li><a href="#depth">Depth</a>: work the way a leading expert would.</li>
+    <li><a href="#range">Range</a>: bring in more fields.</li>
+  </ul>
 </header>
 
 <div class="intro">
   <p>Felix Rieseberg, an engineering manager at Anthropic, writes that people ought to be more ambitious when using AI — and that this has become a rallying cry that is hard to follow. He thinks of ambition in four types: Speed, Altitude, Depth, and Range. Speed is doing the same work in less time — “the bread and butter for AI’s economic value” — but it is well established and requires little creativity, so he skips it. The action items below are for the other three. He primarily uses Claude, but says the advice is not model-specific.</p>
 </div>
 
-<h2>Altitude</h2>
+<h2 id="altitude">Altitude</h2>
 <p>Altitude means going up in abstraction and considering the outcome rather than the individual task. Instead of handing the model your best guess at the next step, ask what you want to happen next — the goal beyond the goal. There are still limits: in 2026, “Claude, go make money” does not seem to work for most businesses by itself.</p>
 <ul>
-  <li>Ask for the goal beyond the goal, not the next task. (He went from asking Claude to fix individual crashes to asking it to keep the apps crash-free.)</li>
-  <li>Give the model as much data as you can get, not just the numbers in the template. Ask what changed, why, and what should be done about it.</li>
-  <li>Ask the model to work out the most urgent decisions and start potential directions with for/against arguments.</li>
-  <li>If the current process exists so leadership can catch problems early and move money and people, ask the model to design a better way, show from your own history that it would have caught things sooner, and run it beside the current one.</li>
-  <li>Change the workflow so the model can work at that altitude: give it a way to fetch the relevant reports, map versions to commits, and independently reproduce and verify fixes.</li>
-  <li>Use altitude when you are after an ultimate outcome — a good tell is that you will have meetings to discuss the work. It works less well for creative endeavors.</li>
+  <li><strong>Ask for the goal beyond the goal, not the next task.</strong> (He went from asking Claude to fix individual crashes to asking it to keep the apps crash-free.)</li>
+  <li><strong>Give the model as much data as you can get</strong>, not just the numbers in the template. Ask what changed, why, and what should be done about it.</li>
+  <li><strong>Ask the model to work out the most urgent decisions</strong> and start potential directions with for/against arguments.</li>
+  <li>If the current process exists so leadership can catch problems early and move money and people, <strong>ask the model to design a better way</strong>, show from your own history that it would have caught things sooner, and run it beside the current one.</li>
+  <li><strong>Change the workflow so the model can work at that altitude</strong>: give it a way to fetch the relevant reports, map versions to commits, and independently reproduce and verify fixes.</li>
+  <li><strong>Use altitude when you are after an ultimate outcome</strong> — a good tell is that you will have meetings to discuss the work. It works less well for creative endeavors.</li>
 </ul>
 
-<h2>Depth</h2>
+<h2 id="depth">Depth</h2>
 <p>Depth means considering a task the way a field-leading expert would: going one level deeper to the underlying data, tools, and problems. Push the model to use the tools, techniques, media, and knowledge of the best professionals, and keep pushing until even those people might learn something new from the work.</p>
 <ul>
-  <li>Insist on the same instruments the best in the industry use, not just professional vocabulary. When the model reaches for markdown tables, insist on databases and statistical models. You do not have to know what the experts use; the model usually does.</li>
-  <li>Pick unreasonable goals and tell the model they are very reasonable. If you need a page to load in 5 seconds instead of 10, ask for 200 milliseconds. If something seems impossible, reiterate that it is solvable and the model needs to keep going.</li>
-  <li>Give the model access to the raw information and ask it to adversarially check your assumptions. (“We believe churn is an onboarding problem. Try to reproduce that from the raw data.”)</li>
-  <li>Once the model is deep in the data, ask it to produce new knowledge and find blind spots — for example, build a simulation from your logs, find the earliest signal you do not yet know about, and show that it predicts on data it has not seen.</li>
-  <li>Use an outside judge. Do not ask the model to judge itself. Ideally, give it a tool it can run to get feedback immediately.</li>
-  <li>Ask for a deeper version of the task, not a bigger one. Before rewriting, have the model do the following, then rewrite your prompt to ask for exactly that:</li>
+  <li><strong>Insist on the same instruments the best in the industry use</strong>, not just professional vocabulary. When the model reaches for markdown tables, insist on databases and statistical models. You do not have to know what the experts use; the model usually does.</li>
+  <li><strong>Pick unreasonable goals and tell the model they are very reasonable.</strong> If you need a page to load in 5 seconds instead of 10, ask for 200 milliseconds. If something seems impossible, reiterate that it is solvable and the model needs to keep going.</li>
+  <li><strong>Give the model access to the raw information and ask it to adversarially check your assumptions.</strong> (“We believe churn is an onboarding problem. Try to reproduce that from the raw data.”)</li>
+  <li><strong>Once the model is deep in the data, ask it to produce new knowledge and find blind spots</strong> — for example, build a simulation from your logs, find the earliest signal you do not yet know about, and show that it predicts on data it has not seen.</li>
+  <li><strong>Use an outside judge.</strong> Do not ask the model to judge itself. Ideally, give it a tool it can run to get feedback immediately.</li>
+  <li><strong>Ask for a deeper version of the task, not a bigger one.</strong> Before rewriting, have the model do the following, then rewrite your prompt to ask for exactly that:</li>
 </ul>
-<blockquote>
-  <p>(1) Say what a top professional in this field would do here that you are not asking for; (2) name the rawest material they would start from instead of what has already been digested for you; (3) name the specific methods and tools they would use; (4) say what, other than you or the model, would show the result is right.</p>
-</blockquote>
+<div class="prompt">
+  <p class="prompt-label">Try this prompt</p>
+  <ol>
+    <li>Say what a top professional in this field would do here that you are not asking for.</li>
+    <li>Name the rawest material they would start from instead of what has already been digested for you.</li>
+    <li>Name the specific methods and tools they would use.</li>
+    <li>Say what, other than you or the model, would show the result is right.</li>
+  </ol>
+</div>
 
-<h2>Range</h2>
+<h2 id="range">Range</h2>
 <p>Range means considering the work from more fields than would have been economical in the past. As AI products make multi-agent systems easier, this is where Rieseberg sees the most magic — but putting it into practice takes creativity.</p>
 <ul>
-  <li>Ask the model to bring in additional fields. Use multiple threads, orchestrators, or subagents when that helps assemble those perspectives.</li>
-  <li>Replace nouns with verbs. A quarterly review is not “a deck”; it is “getting busy people to believe a story about cause and effect, and to decide under uncertainty, in 30 minutes.” The verbs make it easier to see which fields might help.</li>
-  <li>Assemble the crew to find fields and techniques, not to role-play. Don’t ask the model to write like a short seller; ask it to do what a short seller does to research their position.</li>
-  <li>Look past the obvious tools for the task. He only thought to use Claude for 3D homepage environments after seeing a colleague use Blender — even though he had previously made video games.</li>
+  <li><strong>Ask the model to bring in additional fields.</strong> Use multiple threads, orchestrators, or subagents when that helps assemble those perspectives.</li>
+  <li><strong>Replace nouns with verbs.</strong> A quarterly review is not “a deck”; it is “getting busy people to believe a story about cause and effect, and to decide under uncertainty, in 30 minutes.” The verbs make it easier to see which fields might help.</li>
+  <li><strong>Assemble the crew to find fields and techniques, not to role-play.</strong> Don’t ask the model to write like a short seller; ask it to do what a short seller does to research their position.</li>
+  <li><strong>Look past the obvious tools for the task.</strong> He only thought to use Claude for 3D homepage environments after seeing a colleague use Blender — even though he had previously made video games.</li>
 </ul>
 
-<div class="closing-note">
+<h2 id="ambition">Raise your own ambition</h2>
   <p>Across all three, give the model a computer that can install software and access to relevant data, whether through MCP connectors or other means. Use a tool that makes that possible.</p>
   <p>The reason this is necessary, Rieseberg argues, is self-efficacy: humans are held back by what they believe possible, and usually trust themselves only in narrow disciplines. That constraint can be hacked:</p>
   <ul>
-    <li>Set specific hard goals rather than telling yourself to try your best. (Locke and Latham found this beats “do your best”; Patrick Collison’s “Fast” list collects audacious goals with tight deadlines.)</li>
-    <li>Treat hard things as possible. (George Dantzig solved two unsolved statistics problems after copying them off the blackboard, thinking they were homework.)</li>
-    <li>Watch someone else do the hard thing. (Roger Bannister’s four-minute mile was matched 46 days later; in the same London race where Sabastian Sawe ran the first official sub-two-hour marathon, the runner-up also broke two hours.)</li>
-    <li>Give yourself permission to fail. (The core thesis of <em>The Inner Game of Tennis</em>; Linux was announced as “just a hobby, won’t be big and professional like gnu.”)</li>
+    <li><strong>Set specific hard goals</strong> rather than telling yourself to try your best. <span class="example">Locke and Latham found this beats “do your best”; Patrick Collison’s “Fast” list collects audacious goals with tight deadlines.</span></li>
+    <li><strong>Treat hard things as possible.</strong> <span class="example">George Dantzig solved two unsolved statistics problems after copying them off the blackboard, thinking they were homework.</span></li>
+    <li><strong>Watch someone else do the hard thing.</strong> <span class="example">Roger Bannister’s four-minute mile was matched 46 days later; in the same London race where Sabastian Sawe ran the first official sub-two-hour marathon, the runner-up also broke two hours.</span></li>
+    <li><strong>Give yourself permission to fail.</strong> <span class="example">The core thesis of <em>The Inner Game of Tennis</em>; Linux was announced as “just a hobby, won’t be big and professional like gnu.”</span></li>
   </ul>
-</div>
 
 <footer class="note">
   <p>This page is a key-takeaways summary of Felix Rieseberg’s article, not original writing by popcat001. Read the original: <a href="https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/">How to be more ambitious: A tutorial for humans with models</a> (felixrieseberg.com, October 13, 2026).</p>
