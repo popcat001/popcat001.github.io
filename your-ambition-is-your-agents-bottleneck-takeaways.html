@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-67RQCF9R6K"></script>
+<script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-67RQCF9R6K');</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Ambition Is Your Agent’s Bottleneck: Key Takeaways</title>
+<meta name="description" content="A summary of Addy Osmani’s essay on being more ambitious with agents: climb the 2x–100x ladder, ask why not tomorrow, and build the checks that make validated production possible.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..650;1,7..72,400&display=swap">
+<style>
+:root {
+  --bg: #f6f3ee;
+  --ink: #0f0d0c;
+  --text: #37332e;
+  --muted: #5c574f;
+  --line: #e6e0d6;
+  --accent: #c45c3e;
+  --accent-soft: #f3e3d8;
+  --link: #9a3f28;
+}
+* { box-sizing: border-box; }
+html { font-size: 18px; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: "Literata", Georgia, serif;
+  line-height: 1.7;
+  text-rendering: optimizeLegibility;
+}
+.wrap { max-width: 800px; margin: 0 auto; padding: 2.2rem 1.25rem 4rem; }
+.back { margin: 0 0 1.2rem; font-size: 0.9rem; }
+.back a { color: var(--muted); text-decoration: none; }
+.back a:hover { color: var(--link); }
+header.hero { margin-bottom: 2rem; }
+.kicker {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 0.7rem;
+}
+h1, h2, h3 { color: var(--ink); text-wrap: balance; }
+h1 {
+  font-size: clamp(1.9rem, 6vw, 2.6rem);
+  line-height: 1.15;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.85rem;
+}
+.dek { font-size: 1.08rem; color: var(--muted); margin: 0; }
+.meta {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin: 0.9rem 0 0;
+  line-height: 1.6;
+}
+.recap { list-style: none; margin: 1.6rem 0 0; padding: 0; border-top: 1px solid var(--line); }
+.recap li { margin: 0; padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
+.recap a { font-weight: 650; }
+.intro { margin: 1.6rem 0 0.4rem; }
+h2 {
+  font-size: 1.65rem;
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 3.4rem 0 0.8rem;
+  padding-top: 1.8rem;
+  border-top: 1px solid var(--line);
+  letter-spacing: -0.01em;
+}
+h2 + p { font-size: 1.08rem; }
+h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 1.7rem 0 0.5rem;
+}
+p { margin: 0.9rem 0; }
+ul { margin: 0.6rem 0 1rem; padding-left: 1.3rem; }
+li { margin: 0.45rem 0; }
+strong { font-weight: 600; color: var(--ink); }
+.example { display: block; margin-top: 0.15rem; font-size: 0.88rem; line-height: 1.6; }
+em { font-style: italic; }
+a { color: var(--link); }
+.prompt {
+  margin: 1rem 0 1.1rem;
+  padding: 1rem 1.2rem;
+  background: var(--accent-soft);
+  border-radius: 8px;
+}
+.prompt-label { margin: 0; font-weight: 600; color: var(--link); }
+.prompt p { color: var(--ink); }
+.prompt p:last-child { margin-bottom: 0; }
+footer.note {
+  margin-top: 2.2rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+@media (max-width: 540px) {
+  html { font-size: 17px; }
+  .wrap { padding: 1.4rem 1rem 3rem; }
+}
+</style>
+</head>
+<body>
+<article class="wrap">
+<header class="hero">
+  <p class="back"><a href="index.html">← All tutorials</a></p>
+  <div class="kicker">Summary · Addy Osmani</div>
+  <h1>Your Ambition Is Your Agent’s Bottleneck: Key Takeaways</h1>
+  <p class="dek">A summary of Addy Osmani’s essay, organized as action items — not original writing.</p>
+  <p class="meta">
+    Summary of <a href="https://x.com/addyosmani/status/2128026328871952420">Your Ambition is your Agent’s Bottleneck.</a> by <a href="https://x.com/addyosmani">Addy Osmani</a><br>
+    Original published: December 2, 2026 · Estimated read time: ~11 min
+  </p>
+  <ul class="recap" aria-label="Key takeaways">
+    <li><a href="#limiting-factor">You’re usually the limiting factor</a>: ask for more than small, safe tasks.</li>
+    <li><a href="#ladder">The 2x–100x ladder</a>: change the bottleneck, not just the speed.</li>
+    <li><a href="#tomorrow">Why not tomorrow?</a>: divide the estimate by 30 and sort the blockers.</li>
+    <li><a href="#product-ambition">Product ambition</a>: clear the backlog, experiment, and build to learn.</li>
+    <li><a href="#move-the-machines">Move the machines</a>: verify, decide, and kill — then try something bigger.</li>
+  </ul>
+</header>
+
+<div class="intro">
+  <p>Addy Osmani, who works on Claude Code at Anthropic, argues that the 10–100x version of your goals may be more achievable with today’s models than you think. You have to get past two estimates — yours and the model’s. After that, you are rarely blocked by the model’s ability to do the work; you are blocked by the need to verify it, decide whether it’s worth shipping, and kill it when it isn’t. 10x production is easy; the goal now is 10x <em>validated</em> production. The essay builds on <a href="how-to-be-more-ambitious-takeaways.html">Felix Rieseberg’s tutorial on being more ambitious with models</a>.</p>
+</div>
+
+<h2 id="limiting-factor">You’re usually the limiting factor</h2>
+<p>Teams often swap in an agent the way early factories swapped in an electric motor but kept the old line-shaft layout: same plan, same three features, a “respectable” 3x speedup, and the same small tasks they’d give an intern. The job you give an agent is the ceiling for what you can discover about its ability.</p>
+<ul>
+  <li><strong>Be more ambitious than feels reasonable with agents.</strong> A 10% improvement stays in the same framework; a 10x improvement, as Astro Teller has long argued, is a different framework.</li>
+  <li><strong>Pretend your agent is a superintelligence, and run that version of the task.</strong> You don’t have to believe it’s true. More often than not, it will surprise you.</li>
+  <li><strong>Give the agent the bigger goal, guardrails, and a clear definition of done.</strong> Don’t script the steps. Let a thought-out check help decide.</li>
+  <li><strong>Push the model further than even it suggests it can go.</strong> Models learned what work is from humans, so they often recite our memory of how long things take and stay modest about scope.</li>
+  <li><strong>Before you ask an agent to do the old plan faster, ask whether you’d still make the same plan today.</strong> If you wouldn’t, start there. Your plan was probably made when building was expensive.</li>
+</ul>
+
+<h2 id="ladder">Climb the 2x–100x ladder</h2>
+<p>When Osmani is asked how to be more ambitious, he asks the person to choose a multiplier: if this were 2x, 5x, 10x, or 100x cheaper to make, what would I do? Multipliers break at different points. You can’t get to 5x by doubling down on the 2x approach; what has to change shows where the bottleneck actually is.</p>
+<ul>
+  <li><strong>Name the rung you’re actually on.</strong> Most people he talks to are at 2x but think they’re at 10x. 2x is real and where everyone starts — but if you think you’re already at 10x, you won’t build the verification 10x requires, then conclude that AI just produces slop.</li>
+  <li><strong>At 2x, change your tools.</strong> Do the same thing faster; the agent does the work you would have done. The bottleneck moves from typing to reviewing. Ask: “What can I delegate?”</li>
+  <li><strong>At 5x, change your process.</strong> Do things differently: several streams in parallel, no waiting on handoffs. The bottleneck moves from reviewing to coordinating. Ask: “What am I waiting on?”</li>
+  <li><strong>At 10x, change your verification.</strong> Do different things — the next ten features instead of the next three; a quarter’s roadmap in weeks. The bottleneck moves from coordinating to checking. Ask: “What would we build if building cost a tenth?” Here the plan changes. It’s a product problem, not an engineering problem.</li>
+  <li><strong>At 100x, change your decisions.</strong> Ask different questions: twenty experiments instead of one argument; the product you weren’t sure about; the next product. The bottleneck moves from checking to judgment and taste. Ask: “What would we try if trying were nearly free?” At this rung, the company changes.</li>
+  <li><strong>Start with the hardest version you can check.</strong> You can skip rungs, but you can’t skip the checks. A team that jumps to twenty experiments without a way to coordinate them, or tries 10x without automated validation, will get eaten alive by review and coordination problems.</li>
+  <li><strong>Only add zeros as fast as your checks can keep up.</strong> Track revert rate first — it’s your slop meter. If you add a zero and reverts climb, go back a level and build the checks you skipped.</li>
+</ul>
+
+<h2 id="tomorrow">Ask “why not tomorrow?”</h2>
+<p>A “respectable” discount — 30 days instead of 90 — is usually just a 3x gain on a human-typing approach. Estimates are a recollection of how long it took a human to type, and they don’t update automatically when implementation gets cheaper. Speed isn’t the point: it gets you evidence sooner, so you can decide sooner what to keep and what to kill.</p>
+<ul>
+  <li><strong>Take the estimate and divide it by 30.</strong> Three months becomes three days; three weeks becomes tomorrow. Don’t commit to that date. Ask: “What would it take to make this happen by then?”</li>
+  <li><strong>Write down every blocker, and sort them into three piles.</strong> Real constraints (“Legal has to review it.” “Enterprise customers need two weeks’ notice.”) are your actual plan — start them today, in parallel, before anything is built. Inherited constraints (“We always do a design review first.” “The agent said it would take a week.”) should be questioned; many were sized for human-speed work and quietly disappear. Verification constraints (“We wouldn’t know if it worked.”) are the real ceiling — invest here.</li>
+  <li><strong>Treat the “tomorrow” version as an experiment, not a commitment.</strong> Try it under the radar. At minimum, it will show you where the three weeks of work actually was.</li>
+  <li><strong>Design the plan for speed.</strong> The Empire State Building took about thirteen months because materials arrived when needed, parts were pre-cut, and work was coordinated so people weren’t waiting on each other. Speed was a property of the plan, not of the people.</li>
+</ul>
+
+<h2 id="product-ambition">Four kinds of product ambition</h2>
+<p>Once building is cheap, ambition is no longer “which three items can we do next?” It is what you would do if the capacity you already agreed was the limit has changed.</p>
+
+<h3>1. Clear out your agreed-upon backlog</h3>
+<p>Your backlog is a list of things you already decided were worth doing, and then didn’t. That was a capacity issue, and the capacity changed.</p>
+<ul>
+  <li><strong>Ask what it would take to ship the top fifty items in a month</strong> — not which three you can do next. You’ll find the blockers are reviews, vague specs, conflicting requirements, and customers who can’t absorb fifty changes, not “write the code.”</li>
+  <li><strong>Organize the backlog by priority, but also by risk and how easy it is to verify.</strong> Batch low-risk, easy-to-verify work (papercuts, copy, accessibility, small performance fixes): build with agents, gate with automated checks, ship behind flags, no meetings. If it’s low-risk but hard to verify, ship small to a subset, watch, and keep or roll back. If it’s high-risk but easy to verify, build with agents, then review the evidence yourself. Spend your human time on high-risk work that’s hard to verify: pricing, core UX, anything people trust you with.</li>
+  <li><strong>Let good verification carry the routine items</strong> so your judgment goes to the few that need it. The point isn’t to ship 50 things for the sake of it.</li>
+</ul>
+
+<h3>2. Experiment 20 times, don’t argue once</h3>
+<p>When it took a sprint to build a variant, arguing for three weeks over one idea made sense. When build time is less than meeting time, don’t have the meeting. If you lack the traffic for twenty A/B tests, use a cheaper funnel instead.</p>
+<ul>
+  <li><strong>Build ten real prototypes, not wireframes</strong> — real code, a working UI, real backend interactions, running in a sandbox.</li>
+  <li><strong>Dogfood all ten for a day.</strong> You’ll probably kill five, often for reasons you wouldn’t have seen in a wireframe.</li>
+  <li><strong>Run five real-user tests on each remaining idea</strong> (the classic Jakob Nielsen finding that five users surface most usability problems still holds), then test the final two or three with a fake-door or small cohort, and A/B test the last one against the current version.</li>
+  <li><strong>Design the test funnel, the thresholds, and the success criteria.</strong> You’re not a spec-writer anymore. The prototype is your spec. The learning log becomes your PRD.</li>
+</ul>
+
+<h3>3. Build what you don’t know</h3>
+<p>The cost of discovery used to be nearly the cost of commitment, so teams decided by argument and analogy. Now discovery is almost free — but being cheap to build does not mean being cheap to maintain. Code is cheap. Promises aren’t.</p>
+<ul>
+  <li><strong>Build a decent guess, flag it, and show it to the users who asked for it.</strong> You can know a week later.</li>
+  <li><strong>Put the keep-or-kill metric in writing before you launch,</strong> and date it. Example: “If 15% of requesters are actively using this weekly after 30 days, we’ll keep it.”</li>
+  <li><strong>Put a kill date on it, and default to killing it.</strong> If you’ve planned for it, killing is cheap too.</li>
+  <li><strong>Minimize the blast radius:</strong> mark it experimental, put it in a cohort, and make that explicit.</li>
+  <li><strong>Celebrate the kill.</strong> If killing is career-impacting, nobody will really run an experiment. (Teller’s lab at X is famous for incentivizing people to kill their own ideas early.)</li>
+</ul>
+
+<h3>4. The next product, the next business</h3>
+<p>The 100x question is Andy Grove’s: if a new team walked in today, what would they build — not another feature, but a new product? Building was never the only hard part, but it is a much smaller one. You no longer have to raise money or spin up a division just to learn whether an idea is worth the expensive parts: distribution, trust, sales, support, and what not to build.</p>
+<ul>
+  <li><strong>Walk out, come back in, and ask what a new team in your market would build.</strong></li>
+  <li><strong>Look at internal tools that are secretly products,</strong> and at the workarounds your customers already run around you — the CSV export, the Zapier automation, the intern porting data. Every workaround is a half-assed product someone really needed.</li>
+  <li><strong>Prototype the startup that would replace you</strong> — a piece of code over a few weeks, with one or two engineers, not a strategy slide — and run it against your product. If someone could build a better one, that’s the most important thing you can learn this year.</li>
+</ul>
+
+<h2 id="move-the-machines">Move the machines</h2>
+<p>As building gets cheaper, the constraint moves to verifying the work, deciding what deserves to ship, and killing what doesn’t. Agents can help with all three, but people still own the judgment. When building was expensive, scarcity did a lot of the deciding. Now you need new ways to force discipline. The stuff you choose not to build is the product.</p>
+<ul>
+  <li><strong>Build the four layers of validation, not just passing tests:</strong> automated rejection (tests, evals, type systems, visual diffs, performance budgets); safe exposure (preview environments, feature flags, staged rollouts, a kill switch); real signal (telemetry you trust, a short loop to real users); and a spec for what “good” means, written down before anything is built — the part teams usually skip. With no spec, the model guesses, and “AI just produces slop” is often the result.</li>
+  <li><strong>Measure your real velocity by what you’d stand behind this Friday,</strong> not by how many reasonable-looking features an agent wrote.</li>
+  <li><strong>Track one signal for each constraint:</strong> revert rate for verification, time from evidence to decision for deciding, and the share of missed-threshold experiments you actually kill on time.</li>
+  <li><strong>Don’t let finished-but-unshipped work pile up.</strong> Lean manufacturing calls that inventory. Many teams on this path are about to find out they’re operating a warehouse.</li>
+  <li><strong>Handle the constraints agents don’t fix:</strong> ship in coherent releases so you don’t overwhelm customer attention; move decisions closer to the work and agree cut-off criteria in advance; bring support, docs, sales, and legal along (agents can draft enablement with the feature); be explicit about ownership and interfaces, and run integration checks constantly; spend the time you save on the taste decisions only people can make.</li>
+  <li><strong>Keep an <code>IMPOSSIBLE.md</code> in your repo:</strong> what the agent tried and failed at, with the task, the prompt, the context, and the check that failed. Rerun it with better inputs and better checks as models improve. Many “impossible” things are simply underspecified. Let your ambition rise with the results.</li>
+  <li><strong>Pick a project you’ve been putting off because it seems too big.</strong> Divide the estimate by 30, write down what would have to be true, and start on those blockers today. Drop the steps that exist only because building used to be slow. Build the missing checks first. Then give the agent the goal, guardrails, a clear definition of done, and a way to check its work. If it works, try something bigger. If it doesn’t, fix what you can, add the rest to <code>IMPOSSIBLE.md</code>, and try again when the next model comes out.</li>
+  <li><strong>Don’t try to burn the token budget.</strong> Pick one ambitious task on your existing plan — the one that would teach you the most about what your agent can do — and start there.</li>
+</ul>
+<div class="prompt">
+  <p class="prompt-label">A prompt Osmani would use to push a plan</p>
+  <p>Here’s our roadmap for next quarter: [roadmap]. Here’s our prioritized backlog: [backlog].</p>
+  <p>Assume it’s now 10x cheaper to build things, but we have the same review capacity, the same amount of user attention and the same decision-making process. Taking that seriously, how would you rewrite the roadmap? What could we try that isn’t on it? Divide each estimate by 30. What would have to be true to hit that, sorted into real constraints, inherited constraints and verification gaps? Which decisions are we debating that we should test instead, and what’s the cheapest test, with success criteria and kill dates? What would we need to ship safely at this pace? What should we stop doing? Don’t water the answer down to fit our current pace.</p>
+  <p>If you were a two-person startup starting today with the latest AI tools, going after our product’s customers, where would you start, what would you deliberately not build, and what do our users put up with today that you’d get rid of? Which of those could we build ourselves in two weeks, and what would stop us?</p>
+</div>
+
+<footer class="note">
+  <p>This page is a key-takeaways summary of Addy Osmani’s article, not original writing by popcat001. Read the original: <a href="https://x.com/addyosmani/status/2128026328871952420">Your Ambition is your Agent’s Bottleneck.</a> (X, December 2, 2026).</p>
+</footer>
+</article>
+</body>
+</html>

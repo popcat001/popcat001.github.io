@@ -14,6 +14,7 @@ Personal site hosting in-depth AI engineering tutorials.
 - [Anthropic 推出 Claude Ship 测试版](introducing-claude-ship.html) (中文)
 - [Beyond Code Generation: Architecture and Verification in the Age of Agentic AI](beyond-code-generation-agentic-ai.html)
 - [How to Be More Ambitious: Key Takeaways](how-to-be-more-ambitious-takeaways.html) (summary of Felix Rieseberg)
+- [Your Ambition Is Your Agent’s Bottleneck: Key Takeaways](your-ambition-is-your-agents-bottleneck-takeaways.html) (summary of Addy Osmani)
 
 ## Adding a new article
 
