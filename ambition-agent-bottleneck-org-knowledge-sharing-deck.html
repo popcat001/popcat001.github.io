@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Your ambition is your agent’s bottleneck · Knowledge sharing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400..600&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root {
+  --bg: #FAF8F4;
+  --ink: #22201D;
+  --gray: #655F57;
+  --line: #CFC9BF;
+  --accent: #A63D1E;
+  --head: #F3E3D8;
+  --serif: "Literata", Georgia, serif;
+  --sans: "Instrument Sans", Calibri, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #1E1C1A; overflow: hidden; }
+body { font-family: var(--sans); color: var(--ink); }
+
+/* Each slide is a fixed 1600x900 canvas, scaled to fit the window. */
+.deck { position: fixed; inset: 0; display: grid; place-items: center; }
+.slide {
+  position: absolute; width: 1600px; height: 900px; background: var(--bg);
+  padding: 64px 90px 56px; display: none; flex-direction: column;
+  transform-origin: center center;
+}
+.slide.active { display: flex; }
+
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; letter-spacing: -0.01em; }
+h2 { font-size: 54px; line-height: 1.1; margin-bottom: 18px; }
+.lead { font-family: var(--serif); font-size: 26px; line-height: 1.35; color: var(--gray); max-width: 1300px; }
+.lead.strong { color: var(--ink); font-size: 36px; line-height: 1.25; }
+.note { font-size: 24px; line-height: 1.4; color: var(--gray); margin-top: 22px; max-width: 1350px; }
+.foot { margin-top: auto; font-size: 16px; color: var(--gray); line-height: 1.4; }
+.foot a { color: inherit; }
+
+/* Slide 1 */
+.title h1 { font-size: 92px; line-height: 1.05; margin-top: 150px; max-width: 1150px; }
+.title .rule { height: 1px; background: var(--line); margin: 56px 0 30px; }
+.title .sub { font-family: var(--serif); font-size: 30px; color: var(--gray); }
+.title .by { font-size: 20px; color: var(--gray); margin-top: 16px; }
+
+/* Slide 2: one statement, then a quiet list */
+.takeaway .big { font-family: var(--serif); font-size: 50px; line-height: 1.18; max-width: 1250px; margin-top: 40px; }
+.takeaway .why { font-size: 26px; line-height: 1.45; color: var(--gray); max-width: 1200px; margin-top: 30px; }
+.takeaway ul { list-style: none; margin-top: 18px; }
+.takeaway li { font-size: 24px; line-height: 1.45; padding: 5px 0 5px 26px; position: relative; }
+.takeaway li::before { content: "–"; position: absolute; left: 0; color: var(--gray); }
+.takeaway li b { font-weight: 600; }
+
+/* Slide 3: label/text rows */
+.rows { margin-top: 30px; border-top: 1px solid var(--line); }
+.rows > div { display: grid; grid-template-columns: 440px 1fr; gap: 40px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.rows h3 { font-size: 25px; line-height: 1.3; }
+.rows p { font-size: 22px; line-height: 1.45; }
+
+/* Practice slide: 5x and 10x in my own work */
+.practice { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; margin-top: 34px; }
+.practice .level { font-family: var(--serif); font-size: 30px; padding-bottom: 14px; border-bottom: 1px solid var(--ink); }
+.practice .level span { color: var(--accent); margin-right: 14px; }
+.step { display: grid; grid-template-columns: 170px 1fr; gap: 20px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.step .when { font-size: 16px; font-weight: 500; color: var(--gray); text-transform: uppercase; letter-spacing: 0.06em; padding-top: 5px; }
+.step .what { font-size: 23px; font-weight: 600; }
+.step .what code { font-family: var(--sans); font-weight: 600; background: #EFEBE4; border-radius: 4px; padding: 1px 7px; }
+.step p { font-size: 20px; line-height: 1.4; margin-top: 4px; }
+.practice .sum { font-family: var(--serif); font-size: 22px; color: var(--gray); margin-top: 18px; }
+
+.howto { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--line); }
+.howto p { font-size: 18px; line-height: 1.45; color: var(--gray); margin-top: 6px; }
+.howto b { color: var(--ink); font-weight: 600; }
+.howto code { font-family: var(--sans); font-size: 0.95em; background: #EFEBE4; border-radius: 4px; padding: 0 5px; }
+
+a.jump { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+a.jump::after { content: " →"; color: var(--accent); font-weight: 600; }
+a.jump:hover { color: var(--accent); }
+
+/* Tables */
+table { width: 100%; border-collapse: collapse; margin-top: 30px; }
+th, td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+th { font-size: 17px; font-weight: 500; color: var(--gray); padding: 12px 18px 12px 0; }
+td b { font-weight: 600; }
+td { font-size: 22px; line-height: 1.4; padding: 16px 18px 16px 0; }
+td:first-child { font-family: var(--serif); font-size: 24px; }
+.ladder th { background: var(--head); color: var(--ink); font-weight: 600; font-size: 19px; padding: 14px 16px; }
+.ladder td { padding: 16px; font-size: 20px; }
+.ladder td:first-child { font-size: 26px; }
+tr.key td { color: var(--accent); }
+
+/* Navigation */
+.bar { position: fixed; right: 18px; bottom: 14px; display: flex; gap: 6px; align-items: center; font: 13px var(--sans); color: #B8B1A6; user-select: none; }
+.bar button { background: none; border: 1px solid #4A4640; color: #D8D2C8; width: 30px; height: 26px; border-radius: 4px; cursor: pointer; font-size: 14px; }
+.bar button:hover { border-color: #8A8378; }
+
+@media print {
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { background: none; overflow: visible; height: auto; }
+  .deck { position: static; display: block; }
+  .slide { display: flex !important; position: relative; transform: none !important; page-break-after: always; }
+  .bar { display: none; }
+}
+</style>
+</head>
+<body>
+<main class="deck">
+
+<section class="slide title">
+  <h1>Your ambition is your agent’s bottleneck</h1>
+  <div class="rule"></div>
+  <p class="sub">Takeaways from Addy Osmani’s article, and actions any team can try</p>
+  <p class="by">Shawn (Xiang) Wu · Knowledge sharing · Dec 17, 2026</p>
+  <p class="foot">Source: Addy Osmani, “<a href="https://x.com/addyosmani/status/2128026328871952420">Your Ambition is your Agent’s Bottleneck</a>,” X, Dec 2, 2026</p>
+</section>
+
+<section class="slide takeaway">
+  <h2>Key takeaway</h2>
+  <p class="big">The 10–100x version of your goals is more doable with today’s models than you think.</p>
+  <p class="why">The model’s ability will rarely block you. These three will:</p>
+  <ul>
+    <li><b>Verifying it:</b> can you check the work fast enough to trust it?</li>
+    <li><b>Deciding on it:</b> can you decide what ships as fast as it gets built?</li>
+    <li><b>Killing it:</b> can you stop what isn’t working, on time?</li>
+  </ul>
+  <p class="foot">Source: Addy Osmani, “<a href="https://x.com/addyosmani/status/2128026328871952420">Your Ambition is your Agent’s Bottleneck</a>,” X, Dec 2, 2026</p>
+</section>
+
+<section class="slide">
+  <h2>You’re usually the limiting factor</h2>
+  <p class="lead">The job you give an agent is the ceiling on what you learn it can do.</p>
+  <div class="rows">
+    <div><h3>Aim for 10x, not a “respectable” 3x</h3><p>Teams add an agent to the same plan, like early factories that added electric motors but kept the old line-shaft layout. A 2–3x gain keeps the framework; a 10x gain, as Astro Teller argues, needs a new one.</p></div>
+    <div><h3>Pretend your agent is a superintelligence</h3><p>Run that version of the task. You don’t have to believe it. More often than not, it will surprise you.</p></div>
+    <div><h3>Give the goal, not the steps</h3><p>Give the bigger goal, guardrails, and a clear definition of done. Let a thought-out check help decide.</p></div>
+    <div><h3>Push past its own estimate</h3><p>Models learned from us how long work takes, so they stay modest about scope.</p></div>
+    <div><h3>Rethink the plan first</h3><p>Would you still make the same plan today? If not, start there. It was probably made when building was expensive.</p></div>
+  </div>
+  <p class="foot">Source: Addy Osmani, “<a href="https://x.com/addyosmani/status/2128026328871952420">Your Ambition is your Agent’s Bottleneck</a>,” X, Dec 2, 2026</p>
+</section>
+
+<section class="slide">
+  <h2>Climb the 2x–100x ladder</h2>
+  <table class="ladder">
+    <colgroup><col style="width:10%"><col style="width:35%"><col style="width:33%"><col style="width:22%"></colgroup>
+    <tr><th>Multiplier</th><th>What you’re really doing</th><th>What it takes to get here</th><th>The question to ask</th></tr>
+    <tr><td>2x</td><td>The same thing, faster. The agent does the work you would have done.</td><td><b>Tools.</b> Hand the agent the work you would have typed, and review what it writes.</td><td>“What can I delegate?”</td></tr>
+    <tr><td>5x</td><td>Different things. Several streams in parallel, no waiting on handoffs.</td><td><a class="jump" href="#5" title="See how I do this, slide 5"><b>Process.</b></a> Automate review and run work in parallel streams.</td><td>“What am I waiting on?”</td></tr>
+    <tr><td>10x</td><td>Different things. The next ten features instead of the next three; a quarter’s roadmap in weeks.</td><td><a class="jump" href="#5" title="See how I do this, slide 5"><b>Goals and checks.</b></a> Give outcomes with a clear “done,” and checks you trust without reading every line.</td><td>“What would we build if building cost a tenth?”</td></tr>
+    <tr><td>100x</td><td>Different questions. Twenty experiments instead of one argument; the product you weren’t sure about; the next product.</td><td><b>Decisions.</b> Set a pass mark and an end date for each bet, and drop what misses.</td><td>“What would we try if trying were nearly free?”</td></tr>
+  </table>
+  <p class="foot">Adapted from Osmani. He says many people think they are at 10x, but most he talks to are at 2x. You can skip a level, but you can’t skip what it takes.</p>
+</section>
+
+<section class="slide">
+  <h2>Working toward 5x and 10x</h2>
+  <div class="practice">
+    <div>
+      <p class="level"><span>5x</span>Automate review</p>
+      <div class="step"><p class="when">Before the PR</p><div><p class="what"><code>/ship-check</code></p><p>An agent simplifies and reviews my change, and adds a security review for risky areas.</p></div></div>
+      <div class="step"><p class="when">When the PR opens</p><div><p class="what">CI checks</p><p>Lint and tests run on every PR, with no one asking.</p></div></div>
+      <div class="step"><p class="when">After the PR</p><div><p class="what"><code>/talos-review-loop</code></p><p>An agent fixes the AI reviewer’s comments and asks again, until the PR is marked “ai-reviewed.”</p></div></div>
+      <p class="sum">Review stops being the slow step.</p>
+    </div>
+    <div>
+      <p class="level"><span>10x</span>Spec and verify</p>
+      <div class="step"><p class="when">Spec</p><div><p class="what"><code>product-design</code> <code>technical-design</code></p><p>What we build, for whom, and how we know it works. For big features, I approve the plan before any code.</p></div></div>
+      <div class="step"><p class="when">Verify</p><div><p class="what"><code>/verify-finguru</code> <code>feature map</code></p><p>An agent tests each change in the running app, in a real browser.</p></div></div>
+      <p class="sum">The spec says what “done” means. Verification proves it.</p>
+      <div class="howto">
+        <p><b>Feature map</b> (<code>docs/features/</code>): a plain-language description of what the Finguru web app does and how to click through it.</p>
+        <p><b><code>/verify-finguru</code></b>: starts a separate local copy of the app, follows those descriptions in a real browser (headless Chromium), and saves proof.</p>
+        <p>One skill, <code>/pstack:create-verification-skill</code>, built both <code>/verify-finguru</code> and the first feature map.</p>
+      </div>
+    </div>
+  </div>
+  <p class="foot">Talos: our AI code reviewer.</p>
+</section>
+
+<section class="slide">
+  <h2>Ask “why not tomorrow?”</h2>
+  <p class="lead">Divide your time estimate by 30. Then sort what blocks you into three groups.</p>
+  <table>
+    <colgroup><col style="width:20%"><col style="width:36%"><col style="width:44%"></colgroup>
+    <tr><th>Blocker</th><th>Example</th><th>What to do</th></tr>
+    <tr><td>Real</td><td>“Legal has to review it.”<br>“We need access to the data.”<br>“We need stakeholder feedback.”</td><td>Start it today, alongside the other work</td></tr>
+    <tr><td>Habit</td><td>“We always do a design review first.”</td><td>Ask if it is still needed</td></tr>
+    <tr class="key"><td>No way to check</td><td>“We wouldn’t know if it worked.”</td><td>Build the check. This is the real limit.</td></tr>
+  </table>
+  <p class="foot">Adapted from Osmani. The short date is a thinking exercise, not a promise.</p>
+</section>
+
+</main>
+
+<nav class="bar" aria-label="Slide navigation">
+  <button id="prev" aria-label="Previous slide">‹</button>
+  <span id="count"></span>
+  <button id="next" aria-label="Next slide">›</button>
+</nav>
+
+<script>
+const slides = [...document.querySelectorAll('.slide')];
+const count = document.getElementById('count');
+let i = 0;
+
+function fit() {
+  const s = Math.min(innerWidth / 1600, innerHeight / 900);
+  slides.forEach(el => el.style.transform = `scale(${s})`);
+}
+
+function show(n) {
+  i = Math.max(0, Math.min(slides.length - 1, n));
+  slides.forEach((el, k) => el.classList.toggle('active', k === i));
+  count.textContent = `${i + 1} / ${slides.length}`;
+  history.replaceState(null, '', `#${i + 1}`);
+}
+
+addEventListener('keydown', e => {
+  if (['ArrowRight', 'PageDown', ' ', 'Enter'].includes(e.key)) { e.preventDefault(); show(i + 1); }
+  if (['ArrowLeft', 'PageUp', 'Backspace'].includes(e.key)) { e.preventDefault(); show(i - 1); }
+  if (e.key === 'Home') show(0);
+  if (e.key === 'End') show(slides.length - 1);
+  if (e.key === 'f') document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+});
+document.getElementById('prev').onclick = () => show(i - 1);
+document.getElementById('next').onclick = () => show(i + 1);
+addEventListener('resize', fit);
+addEventListener('hashchange', () => show((parseInt(location.hash.slice(1)) || 1) - 1));
+
+fit();
+show((parseInt(location.hash.slice(1)) || 1) - 1);
+</script>
+</body>
+</html>
