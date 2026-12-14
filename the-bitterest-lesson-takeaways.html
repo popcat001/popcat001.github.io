@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-67RQCF9R6K"></script>
+<script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-67RQCF9R6K');</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Bitterest Lesson: Key Takeaways</title>
+<meta name="description" content="A summary of Diogo’s essay extending Sutton’s bitter lesson: in ML, doing the right task beats data, data beats compute, and compute beats algorithms — shown by InstructGPT beating a 100x larger GPT-3.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..650;1,7..72,400&display=swap">
+<style>
+:root {
+  --bg: #f6f3ee;
+  --ink: #0f0d0c;
+  --text: #37332e;
+  --muted: #5c574f;
+  --line: #e6e0d6;
+  --accent: #c45c3e;
+  --accent-soft: #f3e3d8;
+  --link: #9a3f28;
+}
+* { box-sizing: border-box; }
+html { font-size: 18px; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: "Literata", Georgia, serif;
+  line-height: 1.7;
+  text-rendering: optimizeLegibility;
+}
+.wrap { max-width: 800px; margin: 0 auto; padding: 2.2rem 1.25rem 4rem; }
+.back { margin: 0 0 1.2rem; font-size: 0.9rem; }
+.back a { color: var(--muted); text-decoration: none; }
+.back a:hover { color: var(--link); }
+header.hero { margin-bottom: 2rem; }
+.kicker {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 0.7rem;
+}
+h1, h2, h3 { color: var(--ink); text-wrap: balance; }
+h1 {
+  font-size: clamp(1.9rem, 6vw, 2.6rem);
+  line-height: 1.15;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.85rem;
+}
+.dek { font-size: 1.08rem; color: var(--muted); margin: 0; }
+.meta {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin: 0.9rem 0 0;
+  line-height: 1.6;
+}
+.recap { list-style: none; margin: 1.6rem 0 0; padding: 0; border-top: 1px solid var(--line); }
+.recap li { margin: 0; padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
+.recap a { font-weight: 650; }
+.intro { margin: 1.6rem 0 0.4rem; }
+h2 {
+  font-size: 1.65rem;
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 3.4rem 0 0.8rem;
+  padding-top: 1.8rem;
+  border-top: 1px solid var(--line);
+  letter-spacing: -0.01em;
+}
+h2 + p { font-size: 1.08rem; }
+h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 1.7rem 0 0.5rem;
+}
+p { margin: 0.9rem 0; }
+ul { margin: 0.6rem 0 1rem; padding-left: 1.3rem; }
+li { margin: 0.45rem 0; }
+strong { font-weight: 600; color: var(--ink); }
+.example { display: block; margin-top: 0.15rem; font-size: 0.88rem; line-height: 1.6; }
+em { font-style: italic; }
+a { color: var(--link); }
+.stack { margin: 1.4rem 0 1.6rem; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.stack div {
+  padding: 0.55rem 1rem;
+  text-align: center;
+  font-size: 0.95rem;
+  border-radius: 4px;
+  color: var(--ink);
+  background: var(--accent-soft);
+}
+.stack div:nth-child(1) { width: 40%; }
+.stack div:nth-child(2) { width: 58%; }
+.stack div:nth-child(3) { width: 76%; }
+.stack div:nth-child(4) { width: 94%; background: var(--accent); color: #fff; font-weight: 600; }
+.stack-caption { text-align: center; font-size: 0.85rem; color: var(--muted); margin-top: -0.6rem; }
+figure { margin: 1.4rem 0 1.6rem; }
+figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 0.5rem; line-height: 1.55; }
+.pull {
+  margin: 1.4rem 0;
+  padding: 1rem 1.2rem;
+  background: var(--accent-soft);
+  border-radius: 8px;
+  color: var(--ink);
+  font-size: 1.08rem;
+}
+sup a { text-decoration: none; font-size: 0.75em; }
+ol.notes { padding-left: 1.3rem; font-size: 0.92rem; }
+footer.note {
+  margin-top: 2.2rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+@media (max-width: 540px) {
+  html { font-size: 17px; }
+  .wrap { padding: 1.4rem 1rem 3rem; }
+}
+</style>
+</head>
+<body>
+<article class="wrap">
+<header class="hero">
+  <p class="back"><a href="index.html">← All tutorials</a></p>
+  <div class="kicker">Summary · Diogo (Complete Skeptic)</div>
+  <h1>The Bitterest Lesson: Key Takeaways</h1>
+  <p class="dek">A summary of a short essay on what actually drives ML progress — not original writing.</p>
+  <p class="meta">
+    Summary of <a href="https://typesafe.ai/blog/bitterest-lesson">The Bitterest Lesson</a> by Diogo, also published on <a href="https://www.completeskeptic.com/p/the-bitterest-lesson">Complete Skeptic</a><br>
+    Original published: September 10, 2026 · Estimated read time: ~5 min
+  </p>
+  <ul class="recap" aria-label="Key takeaways">
+    <li><a href="#hierarchy">The hierarchy</a>: right task &gt; data &gt; compute &gt; algorithms.</li>
+    <li><a href="#games">Games hide it</a>: the task is given and data is free, so compute looks like everything.</li>
+    <li><a href="#wrong-order">Research works backwards</a>: we polish algorithms and scaling curves, and skip the messy parts.</li>
+    <li><a href="#instructgpt">InstructGPT is the proof</a>: a model 100x smaller on the right task beat GPT-3.</li>
+    <li><a href="#apply">You get what you optimize for</a>: the most important part of ML isn’t ML.</li>
+  </ul>
+</header>
+
+<div class="intro">
+  <p>Rich Sutton’s <a href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html">bitter lesson</a> says that general methods that use more computation beat clever, hand-built ideas about intelligence: search beat chess knowledge, and neural networks beat hand-designed vision features. The author, who worked on InstructGPT and RLHF at OpenAI, argues that this is only the tip of the iceberg. Below compute sit two lessons that are even more bitter: data, and choosing the right task in the first place. The TL;DR: compute drives progress, but progress is worthless if you are not doing the right task.</p>
+</div>
+
+<h2 id="hierarchy">The hierarchy of what matters</h2>
+<p>The essay’s central claim is an ordering. Each level matters more than the one above it, and the bottom one matters most.</p>
+<div class="stack" aria-label="Pyramid: algorithms at the top, then compute, data, and doing the right task at the base">
+  <div>algorithms</div>
+  <div>compute</div>
+  <div>data</div>
+  <div>doing the right task</div>
+</div>
+<p class="stack-caption">Base matters most. Sutton’s lesson covers the top two layers.</p>
+<ul>
+  <li><strong>Algorithms</strong> matter least. You need one that can learn from your data, but often only the simplest workable one.</li>
+  <li><strong>Compute</strong> beats algorithms. This is Sutton’s original lesson.</li>
+  <li><strong>Data</strong> beats compute. Scale cannot rescue data that doesn’t teach the behavior you want.</li>
+  <li><strong>Doing the right task</strong> beats everything. If the objective is wrong, nothing above it helps.</li>
+</ul>
+
+<h2 id="games">Why games make compute look like everything</h2>
+<p>Sutton’s lesson is easiest to see in games, because games differ from the real world in two ways that hide the bottom of the pyramid.</p>
+<ul>
+  <li><strong>The right task is obvious.</strong> Follow the rules and win, or maximize the score. Nobody has to work out the objective.</li>
+  <li><strong>Data is unlimited.</strong> Self-play generates as much as you want, so data becomes a function of compute.</li>
+  <li><strong>So compute is the next thing that matters.</strong> With the bottom two layers handled for free, it is no surprise that compute dominates.</li>
+</ul>
+<p>The real world gives you neither. ML only makes a reward go up or a loss go down, and someone still has to choose what that objective is. Choosing well requires understanding the outside system the model will operate in. Get it wrong, and everything can work perfectly — the most beautiful loss and scaling curves — while the model is still useless.</p>
+
+<h2 id="wrong-order">Why ML research works in the wrong order</h2>
+<p>Research tends to attack the hierarchy from the top down, which is the reverse of its importance.</p>
+<ul>
+  <li><strong>Researchers love inventing algorithms,</strong> and more recently they have learned to love scaling curves.</li>
+  <li><strong>Data is messy,</strong> so it gets less attention than it deserves.</li>
+  <li><strong>Choosing the right task often means leaving ML entirely</strong> to study users, products, organizations, or whatever part of the world the model is meant to help.</li>
+</ul>
+<p>This is not an argument against scale. Once the task and data are right, scale is incredible. It is an argument against treating scale as the be-all and end-all.</p>
+
+<h2 id="instructgpt">The evidence: InstructGPT vs. GPT-3</h2>
+<p>The author learned this at OpenAI while building InstructGPT with RLHF. GPT-3 was an incredible model trained to predict the next token of internet text, but people wanted a model that followed instructions more than they wanted a super-powered autocomplete.</p>
+<figure>
+  <img src="images/bitterest-lesson/instructgpt-fig31-annotated.png" alt="Chart of human preference against model size (1.3B, 6B, 175B). PPO-ptx, PPO, and SFT models are well above plain GPT at every size; the 1.3B PPO and SFT models, labeled ‘Right task + GPT-2’, beat the 175B GPT model, labeled ‘Wrong task + GPT-3’." width="1456" height="781" loading="lazy">
+  <figcaption>The essay’s annotation of <a href="https://arxiv.org/abs/2203.02155">figure 31 from the InstructGPT paper</a>. Models trained on the right task (SFT, PPO, PPO-ptx) are preferred over plain GPT at every size, and the 1.3B versions beat the 175B GPT-3.</figcaption>
+</figure>
+<ul>
+  <li><strong>The right task beat 100x the parameters.</strong> GPT-2-sized models, more than 100x smaller than GPT-3, trained on the right task<sup><a href="#fn1" id="r1">1</a></sup> with the simplest possible algorithm<sup><a href="#fn2" id="r2">2</a></sup> and barely any compute, clearly beat GPT-3.</li>
+  <li><strong>Scaling alone would take many generations to catch up.</strong> By the author’s estimate, pre-training would need to reach roughly GPT-7 to beat even the simple supervised baseline, and GPT-9 to beat InstructGPT built on GPT-3.<sup><a href="#fn3" id="r3">3</a></sup></li>
+</ul>
+
+<h2 id="apply">You get what you optimize for</h2>
+<div class="pull">The bitterest lesson in ML is that its most important part isn’t ML at all.</div>
+<p>The essay stops at the diagnosis. Read as action items for anyone training, fine-tuning, or evaluating models, the hierarchy suggests:</p>
+<ul>
+  <li><strong>Decide the objective before you tune anything.</strong> Ask what the people using the model actually want — the way users wanted instruction following, not autocomplete.</li>
+  <li><strong>Spend time outside the ML problem.</strong> Study the users, product, or organization the model serves; that is where the right task is found.</li>
+  <li><strong>Treat data as the next lever, not an afterthought.</strong> A popular dataset aimed at the wrong task can make things worse.</li>
+  <li><strong>Use the simplest algorithm that makes the task learnable,</strong> and only invent a new one when a genuinely new task demands it.</li>
+  <li><strong>Scale last.</strong> Once task and data are right, compute pays off enormously; before that, it just produces nice curves.</li>
+</ul>
+
+<h2 id="notes">Notes from the essay</h2>
+<ol class="notes">
+  <li id="fn1">Data without the right task can actively hurt. FLAN, the most popular (and fairly large) fine-tuning dataset at the time, actually lowered instruction-following performance. <a href="#r1">↩</a></li>
+  <li id="fn2">Data is useless without an algorithm that can learn from it, and a genuinely new task may need a new algorithm first. But you only need the simplest method that makes the task possible. <a href="#r2">↩</a></li>
+  <li id="fn3">You could read the gap between the supervised baseline and InstructGPT as evidence that algorithms matter — “two whole GPTs’ worth.” But InstructGPT also uses additional comparison data beyond the supervised baseline. <a href="#r3">↩</a></li>
+</ol>
+
+<footer class="note">
+  <p>This page is a key-takeaways summary of Diogo’s essay, not original writing by popcat001. The action items in “You get what you optimize for” are this summary’s reading of the essay. Read the original: <a href="https://typesafe.ai/blog/bitterest-lesson">The Bitterest Lesson</a> (TypeSafe AI blog, September 10, 2026).</p>
+</footer>
+</article>
+</body>
+</html>
